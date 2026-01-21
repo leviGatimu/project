@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rwanda Parks | Earthy Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav">
+    </nav>
+
+    <!-- Background Texture -->
+    <div class="bg-texture"></div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <header class="hero">
+            <h1>Experience <span class="accent-text">Rwanda's</span> Outdoors</h1>
+            <p>From volcanic hills to urban sanctuaries.</p>
+        </header>
+
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <span class="filter-label">What are you looking for?</span>
+            <div class="filter-group">
+                <button class="filter-btn active" onclick="filterData('all', event)">✨ All</button>
+                <button class="filter-btn" onclick="filterData('park', event)">🌳 Nature Parks</button>
+                <button class="filter-btn" onclick="filterData('playground', event)">🏃 Playgrounds</button>
+            </div>
+        </div>
+
+        <!-- Parks Grid -->
+        <div id="parks-container" class="parks-grid"></div>
+    </main>
+
+    <!-- Park Modal -->
+    <div id="park-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
